@@ -1,0 +1,6 @@
+# Dependencias para MongoDB Consumer
+# Conecta Kafka con MongoDB Atlas en la nube
+
+python-dotenv==1.0.0
+kafka-python-ng==2.2.2
+pymongo==4.6.0
